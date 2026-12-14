@@ -1,0 +1,14 @@
+/*RESET RULE*/
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+/*here comes the styling*/
+
+p {
+    text-transform: capitalize;
+    color: blueviolet;
+    font-size: large;
+}
